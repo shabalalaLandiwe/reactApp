@@ -1,5 +1,9 @@
 .App {
+<<<<<<< HEAD
   text-align: top;
+=======
+  text-align: center;
+>>>>>>> fc3c0b8585d7f6423be9df588b1bb012139ef8b2
 }
 
 .App-logo {
@@ -17,6 +21,7 @@
   background-color: #282c34;
   min-height: 100vh;
   display: flex;
+<<<<<<< HEAD
   flex-direction: row;
   align-items: top ;
   justify-content: top;
@@ -27,6 +32,14 @@
   flex-direction: row;
   display: flex;
 }
+=======
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+>>>>>>> fc3c0b8585d7f6423be9df588b1bb012139ef8b2
 
 .App-link {
   color: #61dafb;
